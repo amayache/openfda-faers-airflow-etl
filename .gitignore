@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+v Envs & secrets
+#.env
+#.env.*
+
+# Airflow
+#logs/
+#plugins/
+#airflow.cfg
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.log
