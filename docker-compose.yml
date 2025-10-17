@@ -1,4 +1,3 @@
-
 services:
   postgres:
     image: postgres:16
@@ -15,5 +14,102 @@ services:
     ports:
       - "${PG_PORT}:5432"
 
+  airflow-init:
+    image: ${AIRFLOW_IMAGE}
+    entrypoint: /bin/bash
+    command: >
+      -c "mkdir -p /sources &&
+          pip install --no-cache-dir -r /sources/requirements/airflow.txt &&
+          airflow db migrate"
+    environment:
+      AIRFLOW__CORE__AUTH_MANAGER: ${AIRFLOW__CORE__AUTH_MANAGER}
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR}
+      AIRFLOW__CORE__LOAD_EXAMPLES: ${AIRFLOW__CORE__LOAD_EXAMPLES}
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:${PG_PORT}/${POSTGRES_DB}
+      AIRFLOW__API__SECRET_KEY: ${AIRFLOW__API__SECRET_KEY}
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET}
+      AIRFLOW__CORE__EXECUTION_API_SERVER_URL: ${AIRFLOW__CORE__EXECUTION_API_SERVER_URL}
+      AIRFLOW__CORE__DAGS_FOLDER: ${AIRFLOW__CORE__DAGS_FOLDER}
+      AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE: ${AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE}
+      AIRFLOW__CORE__STORE_SERIALIZED_DAGS: ${AIRFLOW__CORE__STORE_SERIALIZED_DAGS}
+      AIRFLOW__CORE__HOSTNAME_CALLABLE: socket.getfqdn
+      AIRFLOW__LOGGING__REMOTE_LOGGING: "False"
+      TZ: ${TZ}
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+      - ./requirements:/sources/requirements
+    depends_on:
+      - postgres
+
+  airflow-webserver:
+    image: ${AIRFLOW_IMAGE}
+    restart: unless-stopped
+    command: api-server
+    environment:
+      AIRFLOW__CORE__AUTH_MANAGER: ${AIRFLOW__CORE__AUTH_MANAGER}
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR}
+      AIRFLOW__CORE__LOAD_EXAMPLES: ${AIRFLOW__CORE__LOAD_EXAMPLES}
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:${PG_PORT}/${POSTGRES_DB}
+      AIRFLOW__API__SECRET_KEY: ${AIRFLOW__API__SECRET_KEY}
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET}
+      AIRFLOW__CORE__EXECUTION_API_SERVER_URL: ${AIRFLOW__CORE__EXECUTION_API_SERVER_URL}
+      AIRFLOW__CORE__DAGS_FOLDER: ${AIRFLOW__CORE__DAGS_FOLDER}
+      AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE: ${AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE}
+      AIRFLOW__CORE__STORE_SERIALIZED_DAGS: ${AIRFLOW__CORE__STORE_SERIALIZED_DAGS}
+      AIRFLOW__CORE__HOSTNAME_CALLABLE: socket.getfqdn
+      AIRFLOW__LOGGING__REMOTE_LOGGING: "False"
+      TZ: ${TZ}
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+    hostname: airflow-webserver
+    networks:
+      - default
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  airflow-scheduler:
+    image: ${AIRFLOW_IMAGE}
+    restart: unless-stopped
+    command: scheduler
+    environment:
+      AIRFLOW__CORE__AUTH_MANAGER: ${AIRFLOW__CORE__AUTH_MANAGER}
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR}
+      AIRFLOW__CORE__LOAD_EXAMPLES: ${AIRFLOW__CORE__LOAD_EXAMPLES}
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:${PG_PORT}/${POSTGRES_DB}
+      AIRFLOW__API__SECRET_KEY: ${AIRFLOW__API__SECRET_KEY}
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW__API_AUTH__JWT_SECRET}
+      AIRFLOW__CORE__EXECUTION_API_SERVER_URL: ${AIRFLOW__CORE__EXECUTION_API_SERVER_URL}
+      AIRFLOW__CORE__DAGS_FOLDER: ${AIRFLOW__CORE__DAGS_FOLDER}
+      AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE: ${AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE}
+      AIRFLOW__CORE__STORE_SERIALIZED_DAGS: ${AIRFLOW__CORE__STORE_SERIALIZED_DAGS}
+      AIRFLOW__CORE__HOSTNAME_CALLABLE: socket.getfqdn
+      AIRFLOW__LOGGING__REMOTE_LOGGING: "False"
+      AIRFLOW__SCHEDULER__MIN_FILE_PROCESS_INTERVAL: "30"
+      TZ: ${TZ}
+    hostname: airflow-scheduler
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+    depends_on:
+      - postgres
+    networks:
+      - default
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
 volumes:
   pgdata:
+
+networks:
+  default:
+    name: airflow-network
+    driver: bridge
