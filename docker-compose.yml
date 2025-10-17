@@ -60,6 +60,8 @@ services:
       AIRFLOW__CORE__STORE_SERIALIZED_DAGS: ${AIRFLOW__CORE__STORE_SERIALIZED_DAGS}
       AIRFLOW__CORE__HOSTNAME_CALLABLE: socket.getfqdn
       AIRFLOW__LOGGING__REMOTE_LOGGING: "False"
+      AIRFLOW_CONN_ANALYTICS_DB: ${AIRFLOW_CONN_ANALYTICS_DB}
+
       TZ: ${TZ}
     volumes:
       - ./dags:/opt/airflow/dags
@@ -93,6 +95,7 @@ services:
       AIRFLOW__CORE__HOSTNAME_CALLABLE: socket.getfqdn
       AIRFLOW__LOGGING__REMOTE_LOGGING: "False"
       AIRFLOW__SCHEDULER__MIN_FILE_PROCESS_INTERVAL: "30"
+      AIRFLOW_CONN_ANALYTICS_DB: ${AIRFLOW_CONN_ANALYTICS_DB}
       TZ: ${TZ}
     hostname: airflow-scheduler
     volumes:
