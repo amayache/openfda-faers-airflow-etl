@@ -37,6 +37,7 @@ and upserts into Postgres.
 - Postgres 16 (schema created by SQL in `postgres/initdb`)
 - Python: `requests`, `pandas`, Airflow Postgres provider
 
+
 ## Instructions 
 
 1. First Start DB 
@@ -47,16 +48,41 @@ docker compose up -d postgres
 ```
 docker compose up -d airflow-init
 ```
-3.  up services$
+3.  up services
+
 ```
 docker compose up -d airflow-scheduler airflow-webserver
 ```
+
 4.  Get Airflow Auth credentials
+
 ```
 docker compose logs airflow-webserver
 ```
+
 5.  Trigger the dags reserialisation
+
 ```
 docker compose exec -it airflow-scheduler airflow dags reserialize
 ```
+
 6. Enable the DAG in airflow UI & You're good to go
+
+
+<img width="936" height="451" alt="image" src="image.png" />
+
+
+7. Tweak if needed
+
+```
+OPENFDA_BASE_URL=https://api.fda.gov/drug/event.json
+OPENFDA_API_KEY=   # optional but recommended
+OPENFDA_PAGE_SIZE=100
+OPENFDA_MAX_PAGES=1
+OPENFDA_START_DATE=20150102
+OPENFDA_WINDOW_DAYS=1
+OPENFDA_TASK_RETRIES=2
+OPENFDA_TASK_RETRY_DELAY_SEC=30
+OPENFDA_HTTP_TIMEOUT_SEC=30
+
+```

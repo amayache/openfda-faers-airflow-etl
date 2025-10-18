@@ -33,7 +33,7 @@ API_KEY = os.getenv("OPENFDA_API_KEY")
 PAGE_SIZE = int(os.getenv("OPENFDA_PAGE_SIZE", "200"))           # keep light by default
 MAX_PAGES = int(os.getenv("OPENFDA_MAX_PAGES", "100"))           # 1 = only the first page
 START_DATE = os.getenv("OPENFDA_START_DATE", "20150102")
-MAX_WINDOW_DAYS = int(os.getenv("OPENFDA_WINDOW_DAYS", "1"))   # clamp queries to a tiny window
+MAX_WINDOW_DAYS = int(os.getenv("OPENFDA_WINDOW_DAYS", "1"))   # tiny window
 HEADERS = {"User-Agent": "airflow-openfda-etl/1.0"}
 
 TASK_RETRIES = int(os.getenv("OPENFDA_TASK_RETRIES", "2"))
