@@ -1,0 +1,1780 @@
+ safetyreportid |                              reaction                              
+----------------+--------------------------------------------------------------------
+ 10686852       | Anuria
+ 10686852       | Hypovolaemia
+ 10686852       | Cerebral ischaemia
+ 10686852       | Acute kidney injury
+ 10686852       | Hypothermia
+ 10686852       | Somnolence
+ 10686852       | Acidosis
+ 10686852       | Diarrhoea
+ 10686852       | Decreased appetite
+ 10686852       | Hyperkalaemia
+ 10686852       | Cardiac arrest
+ 10686852       | Sopor
+ 10686852       | Lactic acidosis
+ 10686852       | Blood lactic acid increased
+ 10686852       | Abdominal pain
+ 10686853       | Adverse event
+ 10686853       | Pain
+ 10686854       | Neutrophil count increased
+ 10686854       | Arthralgia
+ 10686854       | Eosinophilia
+ 10686855       | Drug effect incomplete
+ 10686855       | Platelet count decreased
+ 10686855       | Anaemia
+ 10686856       | Sclerosing encapsulating peritonitis
+ 10686856       | Peritonitis
+ 10686856       | Hypertension
+ 10686857       | Musculoskeletal pain
+ 10686857       | Pharyngeal oedema
+ 10686857       | Muscle rupture
+ 10686857       | Sinus disorder
+ 10686857       | Night sweats
+ 10686857       | Sinusitis
+ 10686857       | Muscular weakness
+ 10686857       | Asthenia
+ 10686857       | Insomnia
+ 10686857       | Feeling abnormal
+ 10686857       | Oropharyngeal pain
+ 10686857       | Abdominal discomfort
+ 10686857       | Cough
+ 10686857       | Injection site pain
+ 10686858       | Arrhythmia
+ 10686858       | Drug level increased
+ 10686858       | Abdominal pain
+ 10686858       | Nausea
+ 10686858       | Distributive shock
+ 10686858       | Hypotension
+ 10686858       | Intentional overdose
+ 10686859       | Sopor
+ 10686859       | Acidosis
+ 10686859       | Decreased appetite
+ 10686859       | Blood creatinine increased
+ 10686859       | Tachypnoea
+ 10686859       | Abdominal pain
+ 10686859       | Lactic acidosis
+ 10686859       | Leukocytosis
+ 10686859       | Diarrhoea
+ 10686859       | Hyperkalaemia
+ 10686859       | Hypercapnia
+ 10686859       | Hypothermia
+ 10686859       | Blood lactic acid increased
+ 10686859       | Somnolence
+ 10686859       | Hypotension
+ 10686859       | Acute kidney injury
+ 10686859       | Dyspnoea
+ 10686859       | Anuria
+ 10686860       | Hypertensive encephalopathy
+ 10686861       | Infection
+ 10686862       | Drug withdrawal syndrome
+ 10686862       | Drug ineffective
+ 10686862       | Feeling abnormal
+ 10686863       | Joint swelling
+ 10686863       | Tooth infection
+ 10686863       | Arthralgia
+ 10686863       | Dactylitis
+ 10686863       | Oropharyngeal pain
+ 10686864       | Muscular weakness
+ 10686865       | Pruritus
+ 10686866       | Angle closure glaucoma
+ 10686866       | Myopia
+ 10686867       | Drug ineffective
+ 10686868       | Insomnia
+ 10686868       | Platelet count decreased
+ 10686868       | Pyrexia
+ 10686868       | Anaemia
+ 10686868       | Normal tension glaucoma
+ 10686868       | White blood cell count decreased
+ 10686868       | Rash
+ 10686869       | Injection site mass
+ 10686869       | Injection site erythema
+ 10686870       | Suicidal ideation
+ 10686870       | Fatigue
+ 10686870       | Toxicity to various agents
+ 10686871       | Erythema
+ 10686872       | Death
+ 10686873       | Blood testosterone decreased
+ 10686873       | Drug ineffective
+ 10686874       | Memory impairment
+ 10686874       | Weight decreased
+ 10686874       | Limb discomfort
+ 10686874       | Injection site pain
+ 10686875       | Suicide attempt
+ 10686875       | Nightmare
+ 10686875       | Psychotic disorder
+ 10686875       | Aphasia
+ 10686876       | Respiratory arrest
+ 10686876       | Dizziness
+ 10686876       | Syncope
+ 10686876       | Pain
+ 10686876       | Product preparation error
+ 10686877       | Cough
+ 10686877       | Fatigue
+ 10686877       | Upper respiratory tract infection
+ 10686877       | Amnesia
+ 10686877       | Arthralgia
+ 10686877       | Aphasia
+ 10686877       | Feeling hot
+ 10686877       | Flushing
+ 10686877       | Dysphonia
+ 10686877       | Respiratory tract congestion
+ 10686878       | Speech disorder
+ 10686878       | Drug intolerance
+ 10686878       | Dysphonia
+ 10686878       | Cerebellar syndrome
+ 10686878       | Cough
+ 10686878       | Intracranial aneurysm
+ 10686878       | Cerebrovascular accident
+ 10686878       | Sleep disorder
+ 10686878       | Cerebral infarction
+ 10686878       | Fine motor delay
+ 10686878       | Vertebral artery occlusion
+ 10686879       | Cerebral infarction
+ 10686880       | Blood pressure diastolic decreased
+ 10686880       | Lower limb fracture
+ 10686880       | Fall
+ 10686880       | Pharyngitis streptococcal
+ 10686880       | Infusion related reaction
+ 10686880       | Sinus congestion
+ 10686880       | Bronchitis
+ 10686880       | Rheumatoid arthritis
+ 10686880       | Ligament rupture
+ 10686880       | Breast cancer
+ 10686880       | Lower respiratory tract infection
+ 10686880       | Influenza like illness
+ 10686880       | Nasopharyngitis
+ 10686880       | Blood pressure fluctuation
+ 10686880       | Malaise
+ 10686880       | Asthma
+ 10686881       | Ovarian cancer
+ 10686882       | Neutrophil count decreased
+ 10686882       | Injection site rash
+ 10686882       | Fatigue
+ 10686882       | Burning sensation
+ 10686882       | Gastrooesophageal reflux disease
+ 10686882       | Influenza like illness
+ 10686882       | Oedema peripheral
+ 10686882       | Haematoma
+ 10686882       | Rash
+ 10686882       | Pruritus
+ 10686883       | Death
+ 10686884       | Diabetes mellitus
+ 10686884       | Diplopia
+ 10686885       | Neuropathy peripheral
+ 10686886       | Rash papular
+ 10686886       | Pruritus generalised
+ 10686887       | Contusion
+ 10686887       | Urinary tract infection
+ 10686888       | Protein urine present
+ 10686888       | Memory impairment
+ 10686888       | Repetitive speech
+ 10686888       | Confusional state
+ 10686888       | Sinusitis
+ 10686889       | Pain
+ 10686889       | Hypoaesthesia
+ 10686889       | Drug ineffective
+ 10686889       | Psoriatic arthropathy
+ 10686890       | Abdominal pain upper
+ 10686891       | Asthma
+ 10686891       | Intentional product misuse
+ 10686891       | Pyrexia
+ 10686891       | Viral infection
+ 10686891       | Arthralgia
+ 10686891       | Blood pressure diastolic increased
+ 10686891       | Faeces discoloured
+ 10686891       | Diarrhoea
+ 10686891       | Back pain
+ 10686892       | Foot deformity
+ 10686892       | Lower respiratory tract infection
+ 10686893       | Pneumonia
+ 10686894       | Carotid artery aneurysm
+ 10686894       | Pneumonia
+ 10686894       | Intraventricular haemorrhage
+ 10686895       | Death
+ 10686896       | Death
+ 10686897       | Injection site haemorrhage
+ 10686898       | Fall
+ 10686898       | Upper respiratory tract infection
+ 10686898       | Pneumonia
+ 10686899       | Device difficult to use
+ 10686899       | Injection site pain
+ 10686900       | Dyspnoea
+ 10686901       | Drug dose omission
+ 10686901       | Rheumatoid arthritis
+ 10686902       | Death
+ 10686903       | Drug ineffective
+ 10686904       | Rhinorrhoea
+ 10686904       | Insomnia
+ 10686904       | Feeling of body temperature change
+ 10686904       | Sneezing
+ 10686904       | Myalgia
+ 10686904       | Headache
+ 10686905       | Feeling abnormal
+ 10686905       | Sexual dysfunction
+ 10686905       | Intentional product misuse
+ 10686905       | Movement disorder
+ 10686905       | Fatigue
+ 10686906       | Back pain
+ 10686906       | Gastrointestinal pain
+ 10686906       | Liver disorder
+ 10686906       | Breast ulceration
+ 10686906       | Eructation
+ 10686906       | Skin fissures
+ 10686906       | Tumour marker increased
+ 10686906       | Palmar-plantar erythrodysaesthesia syndrome
+ 10686906       | Weight fluctuation
+ 10686906       | Retinal detachment
+ 10686906       | Constipation
+ 10686906       | Abdominal pain
+ 10686906       | Weight decreased
+ 10686906       | Aspiration pleural cavity
+ 10686906       | Skin discolouration
+ 10686907       | Dyspnoea
+ 10686907       | Hernia
+ 10686907       | Feeling abnormal
+ 10686907       | Migraine
+ 10686907       | Hyperhidrosis
+ 10686907       | Drug withdrawal syndrome
+ 10686907       | Product use issue
+ 10686907       | Pain
+ 10686908       | Drug dose omission
+ 10686909       | Dehydration
+ 10686909       | Seizure
+ 10686909       | Urinary tract infection
+ 10686909       | Vomiting
+ 10686909       | Enuresis
+ 10686910       | Death
+ 10686911       | Neuroleptic malignant syndrome
+ 10686911       | Ileus paralytic
+ 10686911       | Constipation
+ 10686912       | Acute kidney injury
+ 10686913       | Odynophagia
+ 10686914       | Injection site pain
+ 10686914       | Injection site rash
+ 10686914       | Injection site erythema
+ 10686914       | Injection site swelling
+ 10686914       | Injection site extravasation
+ 10686915       | Hospitalisation
+ 10686916       | Cholecystectomy
+ 10686916       | Weight decreased
+ 10686917       | Inappropriate schedule of drug administration
+ 10686917       | Psoriasis
+ 10686918       | Fungal infection
+ 10686919       | Cardio-respiratory arrest
+ 10686920       | Rash
+ 10686921       | Drug ineffective
+ 10686922       | Liver disorder
+ 10686923       | Gastric cancer
+ 10686924       | Injection site pain
+ 10686924       | Chapped lips
+ 10686924       | Musculoskeletal stiffness
+ 10686924       | Injection site mass
+ 10686924       | Injection site pruritus
+ 10686924       | Oral pain
+ 10686924       | Injection site bruising
+ 10686924       | Injection site erythema
+ 10686924       | No therapeutic response
+ 10686925       | Oedema
+ 10686925       | Upper respiratory tract congestion
+ 10686925       | Unevaluable event
+ 10686925       | Vomiting
+ 10686925       | Skin disorder
+ 10686925       | Full blood count decreased
+ 10686925       | Cough
+ 10686926       | Ovarian cancer
+ 10686927       | Tremor
+ 10686927       | Orthostatic hypotension
+ 10686927       | Gait disturbance
+ 10686927       | Dizziness
+ 10686927       | Feeling drunk
+ 10686928       | Inappropriate schedule of drug administration
+ 10686928       | Influenza A virus test positive
+ 10686929       | Malaise
+ 10686930       | Pain
+ 10686930       | Contusion
+ 10686930       | Fall
+ 10686930       | Arthralgia
+ 10686930       | Joint stiffness
+ 10686930       | Headache
+ 10686931       | Speech disorder
+ 10686931       | Feeling jittery
+ 10686931       | Chest pain
+ 10686932       | Influenza like illness
+ 10686932       | Gastroenteritis viral
+ 10686932       | Migraine
+ 10686933       | Vomiting
+ 10686933       | Dizziness
+ 10686933       | Autonomic nervous system imbalance
+ 10686933       | Iron overload
+ 10686933       | Headache
+ 10686933       | Nausea
+ 10686934       | Drug ineffective
+ 10686934       | Skin burning sensation
+ 10686934       | Dermatitis
+ 10686934       | Pruritus
+ 10686934       | Psoriasis
+ 10686934       | Erythema
+ 10686934       | Dry skin
+ 10686935       | Hypersensitivity
+ 10686935       | Pruritus generalised
+ 10686935       | Chest discomfort
+ 10686936       | Chest pain
+ 10686936       | Dyspnoea
+ 10686937       | Fatigue
+ 10686937       | Laryngeal oedema
+ 10686937       | Irritable bowel syndrome
+ 10686938       | Viral infection
+ 10686938       | Haemoglobin decreased
+ 10686938       | Laboratory test abnormal
+ 10686939       | Haemoglobin abnormal
+ 10686939       | Diarrhoea
+ 10686939       | Drug ineffective
+ 10686939       | Somnolence
+ 10686939       | Headache
+ 10686939       | Vision blurred
+ 10686939       | Blood pressure increased
+ 10686940       | Off label use
+ 10686940       | Skin burning sensation
+ 10686940       | Alopecia
+ 10686941       | Varicella
+ 10686941       | Viral infection
+ 10686941       | Off label use
+ 10686942       | Dry mouth
+ 10686942       | Dry eye
+ 10686943       | Underdose
+ 10686943       | Device malfunction
+ 10686943       | No adverse event
+ 10686944       | Hip fracture
+ 10686945       | Death
+ 10686946       | Cellulitis
+ 10686947       | Meconium in amniotic fluid
+ 10686947       | Vulvovaginal mycotic infection
+ 10686947       | Exposure during pregnancy
+ 10686947       | Dyspnoea
+ 10686947       | Postpartum haemorrhage
+ 10686947       | Rash
+ 10686947       | Rash macular
+ 10686947       | Pyrexia
+ 10686948       | Hypoxia
+ 10686949       | Jugular vein thrombosis
+ 10686949       | Medical device site reaction
+ 10686950       | Optic neuropathy
+ 10686950       | Feeling cold
+ 10686950       | Visual acuity reduced
+ 10686950       | Optic neuritis
+ 10686951       | Thrombocytopenia
+ 10686951       | Burning sensation
+ 10686951       | Abdominal pain upper
+ 10686951       | Hypocoagulable state
+ 10686952       | Rheumatoid arthritis
+ 10686952       | Injection site pain
+ 10686953       | Malaise
+ 10686954       | Surgery
+ 10686955       | Throat tightness
+ 10686955       | Lip swelling
+ 10686955       | Pruritus generalised
+ 10686955       | Chills
+ 10686955       | Drug administration error
+ 10686955       | Nausea
+ 10686955       | Dyspnoea
+ 10686955       | Rash macular
+ 10686955       | Urticaria
+ 10686956       | Multi-organ failure
+ 10686956       | Hepatitis
+ 10686957       | Dysphagia
+ 10686957       | Application site erythema
+ 10686957       | Chest pain
+ 10686957       | Application site swelling
+ 10686957       | Drug administered at inappropriate site
+ 10686957       | Throat tightness
+ 10686957       | Application site pain
+ 10686957       | Blood pressure increased
+ 10686957       | Dyspnoea
+ 10686957       | Application site bruise
+ 10686958       | Injection site pain
+ 10686959       | Injection site pain
+ 10686960       | Injection site bruising
+ 10686960       | Injection site swelling
+ 10686960       | Injection site erythema
+ 10686961       | Dental fistula
+ 10686961       | Rheumatoid arthritis
+ 10686961       | Uterine cancer
+ 10686961       | Endometrial dysplasia
+ 10686961       | Complication of device removal
+ 10686961       | Tooth infection
+ 10686962       | Pain
+ 10686962       | Injection site bruising
+ 10686962       | Gastric disorder
+ 10686962       | Pain in extremity
+ 10686963       | Vomiting
+ 10686963       | Drug ineffective
+ 10686963       | Rash
+ 10686963       | Gastroenteritis viral
+ 10686964       | Swelling
+ 10686964       | Drug ineffective
+ 10686964       | Vomiting
+ 10686965       | Cardiac disorder
+ 10686965       | Mycoplasma test positive
+ 10686966       | Drug ineffective
+ 10686967       | Bone density abnormal
+ 10686968       | Lung infection
+ 10686968       | Blood triglycerides increased
+ 10686968       | Blood cholesterol increased
+ 10686969       | Arthropathy
+ 10686970       | Productive cough
+ 10686970       | Pyrexia
+ 10686970       | Influenza
+ 10686971       | International normalised ratio increased
+ 10686971       | Drug interaction
+ 10686971       | Mouth haemorrhage
+ 10686972       | Dyspnoea
+ 10686972       | Jaw disorder
+ 10686973       | Fatigue
+ 10686974       | Oesophageal perforation
+ 10686975       | Muscle spasms
+ 10686975       | Wrong drug administered
+ 10686975       | Swelling face
+ 10686975       | Headache
+ 10686975       | Confusional state
+ 10686975       | Neck pain
+ 10686975       | Pain in jaw
+ 10686975       | Nausea
+ 10686975       | Drug dispensing error
+ 10686976       | Insomnia
+ 10686976       | Amenorrhoea
+ 10686976       | Loss of libido
+ 10686976       | Hyperprolactinaemia
+ 10686976       | Vulvovaginal dryness
+ 10686977       | Somnolence
+ 10686977       | Oxygen saturation decreased
+ 10686977       | Miosis
+ 10686977       | Unresponsive to stimuli
+ 10686978       | Oesophageal obstruction
+ 10686978       | Gastrooesophageal reflux disease
+ 10686978       | Neoplasm malignant
+ 10686978       | Dysphagia
+ 10686978       | Product use issue
+ 10686979       | Cardiac disorder
+ 10686980       | Interstitial lung disease
+ 10686981       | Syncope
+ 10686982       | Anxiety
+ 10686982       | Crying
+ 10686982       | Mood altered
+ 10686983       | Sleep disorder
+ 10686983       | Peripheral swelling
+ 10686983       | Fall
+ 10686983       | Hip fracture
+ 10686983       | Urinary tract infection
+ 10686984       | Blood creatine phosphokinase increased
+ 10686985       | Pneumonia
+ 10686985       | Malaise
+ 10686985       | Drug dose omission
+ 10686986       | Lower gastrointestinal haemorrhage
+ 10686986       | Constipation
+ 10686986       | Large intestinal haemorrhage
+ 10686986       | Haematocrit decreased
+ 10686987       | Pyelocaliectasis
+ 10686987       | Chest pain
+ 10686988       | Cardiac arrest
+ 10686989       | Injection site pain
+ 10686990       | Pruritus
+ 10686990       | Lichenoid keratosis
+ 10686990       | Asthenia
+ 10686991       | Drug dose omission
+ 10686991       | Upper limb fracture
+ 10686992       | Menorrhagia
+ 10686992       | Nausea
+ 10686992       | Cholecystectomy
+ 10686992       | Eye irritation
+ 10686992       | Hot flush
+ 10686992       | Menstruation irregular
+ 10686992       | Eye swelling
+ 10686992       | Pelvic pain
+ 10686992       | Gait disturbance
+ 10686992       | Dizziness
+ 10686992       | Back pain
+ 10686992       | Pain
+ 10686993       | Hospitalisation
+ 10686994       | Salmonellosis
+ 10686994       | Colitis
+ 10686995       | Hip fracture
+ 10686995       | Drug dose omission
+ 10686996       | Dermatitis allergic
+ 10686997       | Spinal fracture
+ 10686997       | Drug dose omission
+ 10686998       | Injury associated with device
+ 10686998       | Intentional product misuse
+ 10686999       | Death
+ 10687000       | Pain
+ 10687000       | Fatigue
+ 10687000       | Joint swelling
+ 10687000       | Gait disturbance
+ 10687001       | Sinusitis
+ 10687001       | Injection site reaction
+ 10687001       | Injection site swelling
+ 10687001       | Injection site discolouration
+ 10687001       | Inappropriate schedule of drug administration
+ 10687001       | Injection site pruritus
+ 10687002       | Injection site bruising
+ 10687003       | Therapeutic response decreased
+ 10687004       | Infection
+ 10687005       | Delirium
+ 10687006       | Pain in extremity
+ 10687007       | Urinary tract infection
+ 10687008       | Rash erythematous
+ 10687008       | Skin discolouration
+ 10687009       | Implant site rash
+ 10687009       | Hypersensitivity
+ 10687009       | Pruritus
+ 10687009       | Irritability
+ 10687010       | Vulvovaginal pain
+ 10687011       | Drug ineffective
+ 10687011       | Adverse reaction
+ 10687011       | Injection site reaction
+ 10687012       | Injection site pain
+ 10687012       | Psoriasis
+ 10687012       | Arthritis
+ 10687012       | Drug effect incomplete
+ 10687013       | Influenza like illness
+ 10687013       | Migraine
+ 10687013       | Somnolence
+ 10687013       | Paraesthesia
+ 10687014       | Drug ineffective
+ 10687014       | Product quality issue
+ 10687015       | Flatulence
+ 10687015       | Urinary tract infection
+ 10687015       | Diarrhoea
+ 10687016       | Rash pruritic
+ 10687017       | Drug ineffective
+ 10687017       | Product quality issue
+ 10687018       | Immunodeficiency
+ 10687018       | Angina pectoris
+ 10687018       | Progressive multifocal leukoencephalopathy
+ 10687018       | Nervous system disorder
+ 10687019       | Dizziness
+ 10687019       | Fatigue
+ 10687019       | Hypoglycaemia
+ 10687020       | Pyrexia
+ 10687021       | Hospitalisation
+ 10687022       | Cough
+ 10687022       | Respiratory tract congestion
+ 10687023       | Injection site bruising
+ 10687023       | Wrong technique in drug usage process
+ 10687023       | Injection site reaction
+ 10687024       | Wound
+ 10687024       | Impaired healing
+ 10687025       | Haemoglobin abnormal
+ 10687025       | Oropharyngeal pain
+ 10687025       | Fatigue
+ 10687025       | Haemolysis
+ 10687025       | Yellow skin
+ 10687026       | Hospitalisation
+ 10687027       | Arthralgia
+ 10687028       | Injection site erythema
+ 10687029       | Death
+ 10687030       | Pharyngeal oedema
+ 10687030       | Angioedema
+ 10687030       | Drug hypersensitivity
+ 10687031       | Chest pain
+ 10687031       | Pain
+ 10687031       | Headache
+ 10687031       | Dyspnoea
+ 10687032       | Psoriasis
+ 10687033       | Aphasia
+ 10687033       | Paraesthesia
+ 10687034       | Dizziness
+ 10687034       | Paraesthesia
+ 10687034       | Headache
+ 10687034       | Feeling abnormal
+ 10687034       | Urinary tract infection
+ 10687035       | Road traffic accident
+ 10687036       | Nasopharyngitis
+ 10687037       | Multiple sclerosis relapse
+ 10687037       | Asthenia
+ 10687038       | Visual acuity reduced
+ 10687038       | Blindness unilateral
+ 10687039       | Decubitus ulcer
+ 10687039       | Drug dose omission
+ 10687040       | Cognitive disorder
+ 10687041       | Influenza like illness
+ 10687042       | Multiple sclerosis relapse
+ 10687042       | Treatment failure
+ 10687043       | Respiratory tract infection
+ 10687044       | Nasopharyngitis
+ 10687044       | Headache
+ 10687044       | Muscular weakness
+ 10687045       | Ear disorder
+ 10687045       | Myringotomy
+ 10687046       | Tooth extraction
+ 10687047       | Vascular pain
+ 10687047       | Stress
+ 10687047       | Vein disorder
+ 10687047       | Fatigue
+ 10687047       | Agitation
+ 10687048       | Malaise
+ 10687048       | Fatigue
+ 10687048       | Asthenia
+ 10687049       | Nasopharyngitis
+ 10687050       | Depression
+ 10687050       | Nasopharyngitis
+ 10687050       | Limb injury
+ 10687050       | Multiple sclerosis relapse
+ 10687050       | Memory impairment
+ 10687050       | Drug dose omission
+ 10687050       | Fear
+ 10687050       | Gait disturbance
+ 10687051       | Multiple sclerosis relapse
+ 10687051       | Adverse event
+ 10687052       | Gastric disorder
+ 10687053       | Blood test abnormal
+ 10687054       | Ovarian disorder
+ 10687054       | Hot flush
+ 10687055       | Anxiety
+ 10687055       | Musculoskeletal discomfort
+ 10687055       | Cough
+ 10687056       | Rash pruritic
+ 10687057       | Loss of control of legs
+ 10687057       | Asthenia
+ 10687057       | Motor dysfunction
+ 10687057       | Balance disorder
+ 10687058       | Multiple sclerosis
+ 10687059       | Somnolence
+ 10687059       | Circumstance or information capable of leading to medication error
+ 10687060       | Anaphylactic reaction
+ 10687061       | Mouth swelling
+ 10687061       | Dizziness
+ 10687061       | Gastrointestinal sounds abnormal
+ 10687061       | Flatulence
+ 10687061       | Eructation
+ 10687061       | Product quality issue
+ 10687062       | Abdominal distension
+ 10687063       | Acute kidney injury
+ 10687064       | Anaphylactic reaction
+ 10687065       | Product quality issue
+ 10687065       | Drug ineffective
+ 10687066       | Muscle spasms
+ 10687066       | Muscular weakness
+ 10687066       | Coordination abnormal
+ 10687067       | Blood pressure abnormal
+ 10687068       | Abdominal pain
+ 10687068       | Acne
+ 10687068       | Diarrhoea
+ 10687069       | Gait disturbance
+ 10687069       | Fatigue
+ 10687069       | Asthenia
+ 10687070       | Hemiplegia
+ 10687070       | Paraesthesia
+ 10687071       | Cognitive disorder
+ 10687071       | General symptom
+ 10687072       | Gait disturbance
+ 10687072       | Speech disorder
+ 10687072       | Arthralgia
+ 10687072       | Malaise
+ 10687072       | Pain
+ 10687072       | Hearing impaired
+ 10687073       | Hypersensitivity
+ 10687073       | Blister
+ 10687073       | Infection
+ 10687074       | Frustration
+ 10687075       | Visual impairment
+ 10687076       | Influenza
+ 10687077       | Stress
+ 10687077       | Multiple sclerosis relapse
+ 10687077       | Muscle spasms
+ 10687078       | Injection site haemorrhage
+ 10687078       | Asthenia
+ 10687079       | Venous injury
+ 10687079       | Haemorrhage
+ 10687080       | Frustration
+ 10687080       | Tremor
+ 10687080       | Speech disorder
+ 10687081       | Blood disorder
+ 10687082       | Stress
+ 10687083       | Muscular weakness
+ 10687083       | Balance disorder
+ 10687084       | Toxicity to various agents
+ 10687084       | Drug interaction
+ 10687085       | Anaphylactic reaction
+ 10687086       | Headache
+ 10687086       | Feeling of body temperature change
+ 10687086       | Burning sensation
+ 10687086       | Abdominal pain upper
+ 10687086       | Flushing
+ 10687086       | Rash pruritic
+ 10687087       | Nausea
+ 10687087       | Abdominal pain upper
+ 10687087       | Flatulence
+ 10687087       | Frequent bowel movements
+ 10687087       | Pain
+ 10687087       | Abdominal pain
+ 10687088       | Tooth fracture
+ 10687088       | Pain
+ 10687088       | General symptom
+ 10687089       | Irritable bowel syndrome
+ 10687089       | Pain in extremity
+ 10687089       | Insomnia
+ 10687089       | Burning sensation
+ 10687089       | Vision blurred
+ 10687089       | Amnesia
+ 10687089       | Eructation
+ 10687089       | Tremor
+ 10687089       | Flushing
+ 10687089       | Fatigue
+ 10687090       | Animal bite
+ 10687090       | Memory impairment
+ 10687091       | Memory impairment
+ 10687092       | Headache
+ 10687093       | Flushing
+ 10687093       | Muscle twitching
+ 10687093       | Pruritus
+ 10687093       | Paraesthesia
+ 10687094       | Fatigue
+ 10687095       | Dysstasia
+ 10687095       | Weight bearing difficulty
+ 10687095       | Drug intolerance
+ 10687096       | Confusional state
+ 10687097       | Sinus disorder
+ 10687097       | Fatigue
+ 10687098       | Memory impairment
+ 10687098       | Pruritus
+ 10687098       | Burning sensation
+ 10687098       | Flushing
+ 10687099       | Peripheral swelling
+ 10687099       | Arthralgia
+ 10687099       | Joint swelling
+ 10687100       | Depressed mood
+ 10687100       | Gastritis
+ 10687100       | Nausea
+ 10687100       | Abdominal pain upper
+ 10687100       | Flushing
+ 10687100       | Flatulence
+ 10687100       | Abdominal distension
+ 10687100       | Vomiting
+ 10687101       | Respiratory tract congestion
+ 10687101       | Multiple sclerosis relapse
+ 10687101       | Hypoacusis
+ 10687101       | Nausea
+ 10687101       | Contusion
+ 10687101       | Migraine
+ 10687102       | Gait disturbance
+ 10687102       | Speech disorder
+ 10687102       | Hearing impaired
+ 10687102       | Arthralgia
+ 10687102       | Pain
+ 10687102       | Malaise
+ 10687103       | Insomnia
+ 10687103       | Pollakiuria
+ 10687103       | Thirst
+ 10687103       | Headache
+ 10687103       | Pain
+ 10687104       | Back pain
+ 10687104       | Weight increased
+ 10687104       | Mass
+ 10687105       | Pain
+ 10687105       | Paraesthesia
+ 10687105       | Muscle spasms
+ 10687106       | Skin warm
+ 10687106       | Abdominal pain upper
+ 10687106       | Urticaria
+ 10687106       | Flushing
+ 10687107       | Incorrect dose administered
+ 10687108       | Bladder discomfort
+ 10687108       | Cystitis
+ 10687108       | Urinary retention
+ 10687108       | Gastroenteritis viral
+ 10687109       | Feeding disorder
+ 10687109       | Feeling abnormal
+ 10687109       | Intentional underdose
+ 10687109       | Nausea
+ 10687109       | Nervous system disorder
+ 10687109       | Arnold-Chiari malformation
+ 10687109       | Bipolar disorder
+ 10687109       | Flushing
+ 10687109       | Weight decreased
+ 10687109       | Diarrhoea
+ 10687109       | Prescribed overdose
+ 10687109       | Ischaemic stroke
+ 10687109       | Abdominal pain upper
+ 10687109       | Vomiting
+ 10687109       | Dyspepsia
+ 10687110       | Drug ineffective
+ 10687111       | Nervousness
+ 10687111       | Hot flush
+ 10687111       | Skin ulcer
+ 10687111       | Asthenia
+ 10687111       | Mobility decreased
+ 10687111       | Flushing
+ 10687111       | Feeling hot
+ 10687112       | Adverse event
+ 10687113       | Dizziness
+ 10687114       | Feeling abnormal
+ 10687115       | Drug ineffective
+ 10687115       | Product quality issue
+ 10687116       | Lip swelling
+ 10687116       | Pruritus
+ 10687118       | Drug interaction
+ 10687118       | Drug-induced liver injury
+ 10687119       | Rheumatoid arthritis
+ 10687119       | Drug effect decreased
+ 10687119       | Anxiety
+ 10687120       | Weight increased
+ 10687120       | Respiratory tract congestion
+ 10687120       | Fatigue
+ 10687120       | Dyspnoea
+ 10687121       | Injection site erythema
+ 10687121       | Injection site pain
+ 10687122       | Drug ineffective
+ 10687122       | Product quality issue
+ 10687123       | Upper-airway cough syndrome
+ 10687123       | Oropharyngeal pain
+ 10687123       | Asthenia
+ 10687123       | Productive cough
+ 10687123       | Body temperature abnormal
+ 10687123       | Pain
+ 10687123       | Retching
+ 10687123       | Nausea
+ 10687123       | Headache
+ 10687123       | Fatigue
+ 10687124       | Malaise
+ 10687124       | Unevaluable event
+ 10687125       | Visual acuity reduced
+ 10687125       | Night blindness
+ 10687125       | Myopia
+ 10687125       | Photopsia
+ 10687125       | Chromatopsia
+ 10687125       | Vision blurred
+ 10687125       | Blindness transient
+ 10687125       | Visual impairment
+ 10687126       | Contusion
+ 10687126       | Drug dose omission
+ 10687126       | Hot flush
+ 10687126       | Malignant neoplasm progression
+ 10687127       | Lymphoedema
+ 10687127       | Erysipelas
+ 10687127       | Pain in extremity
+ 10687128       | Dyspepsia
+ 10687128       | Drug ineffective
+ 10687129       | Injection site swelling
+ 10687129       | Injection site erythema
+ 10687129       | Injection site rash
+ 10687130       | Intentional product misuse
+ 10687130       | Vitamin D deficiency
+ 10687130       | Sunburn
+ 10687130       | Abdominal discomfort
+ 10687130       | Gastrooesophageal reflux disease
+ 10687130       | Sinusitis
+ 10687130       | Hypersensitivity
+ 10687130       | Eye disorder
+ 10687130       | Dyspepsia
+ 10687130       | Diverticulitis
+ 10687130       | Nasal congestion
+ 10687130       | Drug dose omission
+ 10687130       | Malaise
+ 10687130       | Dyspnoea
+ 10687130       | Asthma
+ 10687130       | Feeling of body temperature change
+ 10687130       | Chronic sinusitis
+ 10687131       | Sepsis
+ 10687131       | Toxic epidermal necrolysis
+ 10687131       | Distributive shock
+ 10687132       | Restless legs syndrome
+ 10687132       | Condition aggravated
+ 10687132       | Paraesthesia
+ 10687133       | Facial paresis
+ 10687133       | Facial asymmetry
+ 10687133       | Facial paralysis
+ 10687133       | Pain
+ 10687133       | Anxiety
+ 10687133       | Paraesthesia
+ 10687133       | Abnormal sensation in eye
+ 10687133       | Paraesthesia oral
+ 10687133       | Discomfort
+ 10687134       | Hospitalisation
+ 10687135       | Abdominal pain upper
+ 10687135       | Ear pruritus
+ 10687135       | Pruritus
+ 10687135       | Angioedema
+ 10687135       | Generalised erythema
+ 10687136       | Hyponatraemia
+ 10687137       | Thrombocytopenia
+ 10687138       | Chronic kidney disease
+ 10687138       | Haemolytic anaemia
+ 10687139       | Rhabdomyolysis
+ 10687139       | Overdose
+ 10687139       | Myoclonus
+ 10687139       | Suicide attempt
+ 10687140       | Dyspnoea
+ 10687140       | Nasal congestion
+ 10687140       | Injection site swelling
+ 10687140       | Peripheral swelling
+ 10687140       | Weight increased
+ 10687140       | Injection site pain
+ 10687140       | Sinus congestion
+ 10687140       | Ear infection
+ 10687140       | Cough
+ 10687140       | Injection site pruritus
+ 10687140       | Sinusitis
+ 10687140       | Blood pressure increased
+ 10687140       | Mastoiditis
+ 10687140       | Vitreous floaters
+ 10687140       | Nausea
+ 10687140       | Injection site erythema
+ 10687140       | Nasopharyngitis
+ 10687140       | Secretion discharge
+ 10687140       | Hypersensitivity
+ 10687141       | Respiratory tract congestion
+ 10687141       | Rhinorrhoea
+ 10687141       | Chest discomfort
+ 10687141       | Cough
+ 10687142       | Paraesthesia
+ 10687143       | Musculoskeletal pain
+ 10687143       | Blood pressure increased
+ 10687143       | Musculoskeletal stiffness
+ 10687143       | Arthritis
+ 10687143       | Increased tendency to bruise
+ 10687143       | Infusion related reaction
+ 10687143       | Haematoma
+ 10687143       | Arthralgia
+ 10687143       | Transient ischaemic attack
+ 10687143       | Joint swelling
+ 10687144       | Drug dose omission
+ 10687144       | Product quality issue
+ 10687144       | No adverse event
+ 10687145       | Secretion discharge
+ 10687146       | Extravasation
+ 10687147       | Pathological fracture
+ 10687148       | Chloroma (in remission)
+ 10687149       | Seizure
+ 10687150       | Drug hypersensitivity
+ 10687151       | Device occlusion
+ 10687151       | Hypotonia
+ 10687151       | Speech disorder
+ 10687151       | Dystonia
+ 10687151       | Viral infection
+ 10687151       | Flushing
+ 10687151       | Vomiting
+ 10687151       | Muscle spasticity
+ 10687151       | Tachycardia
+ 10687151       | Malaise
+ 10687151       | Irritability
+ 10687151       | Hypertension
+ 10687151       | Motor dysfunction
+ 10687152       | Peripheral swelling
+ 10687152       | Therapeutic response decreased
+ 10687152       | Arthralgia
+ 10687152       | Pain in extremity
+ 10687154       | Wrong drug administered
+ 10687154       | Accidental overdose
+ 10687154       | Accidental exposure to product by child
+ 10687154       | Hepatotoxicity
+ 10687154       | Death
+ 10687155       | Neurotoxicity
+ 10687156       | Venous thrombosis
+ 10687158       | Astrocytoma
+ 10687158       | Diarrhoea
+ 10687158       | Rash pustular
+ 10687158       | Fatigue
+ 10687158       | Oedema peripheral
+ 10687158       | Myalgia
+ 10687158       | Painful defaecation
+ 10687158       | Arthralgia
+ 10687158       | Poor quality sleep
+ 10687162       | Duodenitis
+ 10687162       | Colitis microscopic
+ 10687163       | Ovarian cancer stage I
+ 10687163       | Thyroid cancer stage I
+ 10687163       | Uterine cancer
+ 10687163       | Fallopian tube cancer stage I
+ 10687163       | Cervix carcinoma stage I
+ 10687163       | Overdose
+ 10687163       | Endometrial cancer stage I
+ 10687163       | Blood pressure increased
+ 10687164       | Rhabdomyolysis
+ 10687164       | Back pain
+ 10687166       | Skin infection
+ 10687166       | Femoral neck fracture
+ 10687166       | Anaemia
+ 10687166       | Gastrointestinal haemorrhage
+ 10687171       | Tonsillitis
+ 10687172       | Pneumonia
+ 10687172       | Liver disorder
+ 10687173       | Ankylosing spondylitis
+ 10687173       | Drug ineffective
+ 10687173       | Pain
+ 10687176       | Fungal infection
+ 10687180       | Heart rate increased
+ 10687180       | Sinus congestion
+ 10687180       | Cellulitis
+ 10687180       | Peripheral swelling
+ 10687180       | Asthenia
+ 10687180       | Sinusitis
+ 10687181       | Quadriplegia
+ 10687181       | Encephalomyelitis
+ 10687181       | Nervous system disorder
+ 10687182       | Somnolence
+ 10687182       | Drug dependence
+ 10687183       | Agitation
+ 10687183       | Confusional state
+ 10687183       | Feeling abnormal
+ 10687183       | Irritability
+ 10687183       | Aggression
+ 10687183       | Persecutory delusion
+ 10687184       | Depressed level of consciousness
+ 10687184       | Hyponatraemia
+ 10687184       | Urinary incontinence
+ 10687186       | Angle closure glaucoma
+ 10687186       | Ciliary body disorder
+ 10687186       | Chorioretinal disorder
+ 10687187       | Drug hypersensitivity
+ 10687188       | No adverse event
+ 10687188       | Drug dose omission
+ 10687188       | Product quality issue
+ 10687190       | Anal fissure
+ 10687190       | Confusional state
+ 10687190       | Pain
+ 10687190       | Constipation
+ 10687192       | Dizziness
+ 10687192       | Palpitations
+ 10687192       | Vision blurred
+ 10687192       | Headache
+ 10687193       | Therapy cessation
+ 10687193       | Malignant neoplasm progression
+ 10687193       | Herpes zoster
+ 10687193       | Breast cancer
+ 10687196       | Bradyarrhythmia
+ 10687197       | Head injury
+ 10687197       | Syncope
+ 10687197       | Orthostatic hypertension
+ 10687199       | Myocardial infarction
+ 10687200       | Neoplasm
+ 10687201       | Pain
+ 10687201       | Arthralgia
+ 10687202       | Fatigue
+ 10687202       | Pyrexia
+ 10687202       | Influenza
+ 10687206       | Hypofibrinogenaemia
+ 10687206       | Haematemesis
+ 10687207       | Nausea
+ 10687207       | Distributive shock
+ 10687207       | Abdominal pain
+ 10687207       | Arrhythmia
+ 10687207       | Intentional overdose
+ 10687207       | Drug effect decreased
+ 10687208       | Dyspnoea
+ 10687212       | Middle insomnia
+ 10687213       | Condition aggravated
+ 10687213       | Muscular weakness
+ 10687213       | Myalgia
+ 10687213       | Muscle spasms
+ 10687214       | Inappropriate schedule of drug administration
+ 10687214       | Extra dose administered
+ 10687214       | Drug dose omission
+ 10687215       | Drug ineffective
+ 10687215       | Insomnia
+ 10687216       | Blood testosterone abnormal
+ 10687218       | Female sexual arousal disorder
+ 10687218       | Anxiety
+ 10687218       | Agitated depression
+ 10687218       | Condition aggravated
+ 10687218       | Depression
+ 10687218       | Priapism
+ 10687218       | Perineurial cyst
+ 10687218       | Somatisation disorder
+ 10687218       | Disturbance in sexual arousal
+ 10687219       | Immune reconstitution inflammatory syndrome
+ 10687219       | Cognitive disorder
+ 10687219       | Blood pressure systolic decreased
+ 10687219       | Cachexia
+ 10687219       | Pyrexia
+ 10687219       | Acute kidney injury
+ 10687219       | CSF protein increased
+ 10687219       | Meningitis cryptococcal
+ 10687219       | Hemiparesis
+ 10687219       | White blood cell count decreased
+ 10687219       | CNS ventriculitis
+ 10687219       | Death
+ 10687219       | Photophobia
+ 10687219       | CSF glucose decreased
+ 10687219       | Nystagmus
+ 10687219       | CSF pressure increased
+ 10687219       | Headache
+ 10687219       | Mental status changes
+ 10687221       | Therapeutic response decreased
+ 10687221       | Leukaemia
+ 10687221       | Cytopenia
+ 10687221       | Myelodysplastic syndrome
+ 10687222       | Dyspareunia
+ 10687222       | Penis injury
+ 10687230       | Surgery
+ 10687230       | Post procedural haemorrhage
+ 10687231       | Nephrolithiasis
+ 10687231       | Muscular weakness
+ 10687231       | Thrombosis
+ 10687231       | Plasma cell myeloma recurrent
+ 10687231       | Urinary tract infection
+ 10687231       | Syncope
+ 10687232       | Major depression
+ 10687233       | Inappropriate schedule of drug administration
+ 10687233       | Feeling abnormal
+ 10687235       | Injection site erythema
+ 10687235       | Injection site mass
+ 10687236       | Device malfunction
+ 10687236       | Injection site pain
+ 10687236       | Urticaria
+ 10687236       | Injection site urticaria
+ 10687237       | Death
+ 10687238       | Occult blood positive
+ 10687238       | Red blood cell count decreased
+ 10687238       | Transfusion
+ 10687239       | Lactic acidosis
+ 10687239       | Dehydration
+ 10687239       | Hypotension
+ 10687239       | Gastrointestinal stoma complication
+ 10687239       | Electrolyte depletion
+ 10687239       | Acute prerenal failure
+ 10687239       | Acute kidney injury
+ 10687239       | Haemodialysis
+ 10687240       | Libido disorder
+ 10687240       | Inadequate lubrication
+ 10687242       | Poor peripheral circulation
+ 10687244       | Dizziness
+ 10687244       | Drug interaction
+ 10687245       | Pneumonia
+ 10687247       | Visual acuity reduced
+ 10687247       | Photopsia
+ 10687247       | Eye pain
+ 10687248       | Stem cell transplant
+ 10687249       | Death
+ 10687250       | Malignant neoplasm progression
+ 10687251       | Illness
+ 10687251       | Influenza
+ 10687251       | Forced expiratory volume decreased
+ 10687251       | Nasal congestion
+ 10687251       | Blood pressure increased
+ 10687251       | Weight decreased
+ 10687251       | Asthma
+ 10687251       | Dyspnoea
+ 10687251       | Sinus congestion
+ 10687251       | Sinusitis
+ 10687251       | Cough
+ 10687251       | Nasopharyngitis
+ 10687251       | Rash
+ 10687251       | Incorrect dose administered
+ 10687251       | Hypothermia
+ 10687251       | Product storage error
+ 10687251       | Lower respiratory tract congestion
+ 10687258       | Injection site pruritus
+ 10687258       | Injection site swelling
+ 10687258       | Injection site erythema
+ 10687258       | Injection site urticaria
+ 10687259       | Drug hypersensitivity
+ 10687260       | Asthenia
+ 10687260       | Palpitations
+ 10687260       | Hallucination
+ 10687260       | Neuropathy peripheral
+ 10687260       | Gastrointestinal disorder
+ 10687260       | Tendon disorder
+ 10687260       | Weight decreased
+ 10687260       | Ligament sprain
+ 10687260       | Feeling abnormal
+ 10687260       | Anxiety
+ 10687261       | Compression fracture
+ 10687262       | Death
+ 10687263       | Somnolence
+ 10687263       | Fatigue
+ 10687263       | Off label use
+ 10687263       | Incorrect dosage administered
+ 10687265       | Anaphylactic reaction
+ 10687269       | Fall
+ 10687270       | Eyelid oedema
+ 10687270       | Hypersensitivity
+ 10687270       | Headache
+ 10687270       | Limb injury
+ 10687270       | Pharyngeal oedema
+ 10687270       | Cellulitis
+ 10687270       | Condition aggravated
+ 10687270       | Oedema
+ 10687272       | Dysuria
+ 10687275       | Dyspnoea
+ 10687275       | Vision blurred
+ 10687277       | Malaise
+ 10687278       | Hip arthroplasty
+ 10687278       | Lower limb fracture
+ 10687279       | Cerebrovascular accident
+ 10687280       | Respiratory arrest
+ 10687280       | Disease progression
+ 10687280       | Respiratory failure
+ 10687280       | Cardiac failure
+ 10687287       | Eating disorder
+ 10687287       | Hyperhidrosis
+ 10687287       | Eructation
+ 10687287       | Diverticulitis
+ 10687287       | Nausea
+ 10687288       | Haemoptysis
+ 10687288       | Melaena
+ 10687288       | Shock haemorrhagic
+ 10687288       | Haematuria
+ 10687288       | Renal failure
+ 10687289       | Adrenal suppression
+ 10687291       | Adrenal suppression
+ 10687293       | Adrenal suppression
+ 10687294       | Cholestasis
+ 10687294       | Aspartate aminotransferase increased
+ 10687294       | Alanine aminotransferase increased
+ 10687294       | Pyrexia
+ 10687294       | Decreased appetite
+ 10687294       | Blood bilirubin increased
+ 10687294       | Hepatocellular injury
+ 10687294       | Leukoencephalopathy
+ 10687294       | Abnormal behaviour
+ 10687294       | Inflammation
+ 10687294       | Abdominal pain
+ 10687294       | Hypertension
+ 10687294       | Product use issue
+ 10687296       | Device difficult to use
+ 10687296       | Post procedural discomfort
+ 10687298       | Device expulsion
+ 10687302       | Pneumonia
+ 10687302       | Cough
+ 10687302       | Nasopharyngitis
+ 10687302       | Dyspnoea
+ 10687302       | Nasal congestion
+ 10687302       | Malaise
+ 10687303       | Lung neoplasm malignant
+ 10687305       | Swelling face
+ 10687305       | Abdominal distension
+ 10687305       | Oedema peripheral
+ 10687305       | Swelling
+ 10687305       | Hereditary angioedema
+ 10687305       | Vulvovaginal swelling
+ 10687306       | Urinary tract infection
+ 10687308       | Sepsis
+ 10687308       | Cardiac failure congestive
+ 10687309       | Neoplasm malignant
+ 10687309       | Product use issue
+ 10687309       | Therapeutic product ineffective for unapproved indication
+ 10687310       | Hyperhidrosis
+ 10687310       | Product container issue
+ 10687310       | Inappropriate schedule of drug administration
+ 10687311       | Application site rash
+ 10687312       | Hypoglycaemia
+ 10687312       | Lactic acidosis
+ 10687315       | Visual acuity reduced
+ 10687315       | Off label use
+ 10687315       | Cerebrovascular accident
+ 10687316       | Dermatitis contact
+ 10687321       | Toxicity to various agents
+ 10687321       | Unevaluable event
+ 10687322       | Gastrointestinal haemorrhage
+ 10687322       | Haemorrhagic anaemia
+ 10687322       | Influenza
+ 10687323       | Hepatic failure
+ 10687332       | Somnolence
+ 10687333       | Lower limb fracture
+ 10687336       | Intentional self-injury
+ 10687338       | Death
+ 10687339       | Bronchitis
+ 10687342       | Meningitis
+ 10687342       | Clostridium difficile infection
+ 10687342       | Pyrexia
+ 10687342       | Graft versus host disease
+ 10687342       | Chronic lymphocytic leukaemia
+ 10687342       | Gait disturbance
+ 10687343       | Haemolytic anaemia
+ 10687344       | Blood pressure systolic increased
+ 10687344       | Pyrexia
+ 10687344       | Sleep disorder
+ 10687344       | Decreased appetite
+ 10687344       | Chest pain
+ 10687344       | Epistaxis
+ 10687344       | Abdominal tenderness
+ 10687344       | Abdominal pain
+ 10687344       | Tachyarrhythmia
+ 10687344       | Dysuria
+ 10687344       | Chills
+ 10687344       | Vomiting
+ 10687344       | Platelet count decreased
+ 10687344       | Myocarditis
+ 10687344       | Pain
+ 10687344       | Headache
+ 10687344       | Lymphocyte count decreased
+ 10687344       | Constipation
+ 10687344       | Salivary hypersecretion
+ 10687344       | Diarrhoea
+ 10687345       | Extra dose administered
+ 10687346       | Death
+ 10687347       | Drug hypersensitivity
+ 10687348       | Incorrect route of drug administration
+ 10687351       | Hyperhidrosis
+ 10687351       | Hot flush
+ 10687351       | Muscle spasms
+ 10687351       | Diarrhoea
+ 10687351       | Carcinoid syndrome
+ 10687352       | Vertebral lesion
+ 10687352       | Anti-aquaporin-4 antibody positive
+ 10687352       | Hypoaesthesia
+ 10687352       | Multiple sclerosis relapse
+ 10687354       | Lymphoma
+ 10687354       | Second primary malignancy
+ 10687355       | Joint dislocation
+ 10687355       | Fall
+ 10687355       | Rib fracture
+ 10687359       | Pneumonia
+ 10687359       | Pyrexia
+ 10687359       | Cough
+ 10687359       | Dyspnoea
+ 10687359       | Blood pressure increased
+ 10687359       | Helicobacter infection
+ 10687359       | Duodenal ulcer
+ 10687359       | Polyp
+ 10687359       | Postoperative wound infection
+ 10687359       | Intestinal haemorrhage
+ 10687359       | Diabetes mellitus
+ 10687359       | Rectal polyp
+ 10687359       | Proctalgia
+ 10687359       | Lung neoplasm malignant
+ 10687359       | Cardiac failure
+ 10687359       | Peripheral swelling
+ 10687359       | Atrial fibrillation
+ 10687359       | Haemorrhage
+ 10687359       | Urinary tract infection
+ 10687359       | Arthritis
+ 10687359       | Exostosis
+ 10687359       | Limb discomfort
+ 10687359       | Musculoskeletal discomfort
+ 10687359       | Arthralgia
+ 10687359       | Joint swelling
+ 10687359       | Frustration tolerance decreased
+ 10687359       | Peripheral coldness
+ 10687359       | Weight decreased
+ 10687359       | Contusion
+ 10687359       | Illness
+ 10687359       | Full blood count decreased
+ 10687359       | Urinary incontinence
+ 10687359       | Furuncle
+ 10687359       | Dysuria
+ 10687359       | Underdose
+ 10687359       | Hyperhidrosis
+ 10687359       | Bone pain
+ 10687359       | Gait disturbance
+ 10687359       | Back pain
+ 10687359       | Pain in extremity
+ 10687359       | Bladder disorder
+ 10687359       | Heart rate decreased
+ 10687359       | Blood pressure systolic increased
+ 10687359       | Bone disorder
+ 10687359       | Haemoglobin decreased
+ 10687359       | Feeling abnormal
+ 10687359       | Hypoaesthesia
+ 10687359       | Stress
+ 10687359       | Mass
+ 10687359       | Pain
+ 10687359       | Urine abnormality
+ 10687359       | Muscular weakness
+ 10687359       | Sensitisation
+ 10687359       | Urine odour abnormal
+ 10687359       | Gallbladder disorder
+ 10687359       | COVID-19
+ 10687359       | Feeling cold
+ 10687359       | Asthenia
+ 10687359       | Fatigue
+ 10687359       | Nausea
+ 10687359       | Eating disorder
+ 10687359       | Malaise
+ 10687359       | Dehydration
+ 10687359       | Headache
+ 10687359       | Change of bowel habit
+ 10687359       | Abdominal pain upper
+ 10687359       | Jaundice
+ 10687359       | Abdominal discomfort
+ 10687359       | Thyroid disorder
+ 10687359       | Blood glucose decreased
+ 10687359       | Decreased appetite
+ 10687359       | Dizziness
+ 10687359       | Diarrhoea
+ 10687359       | Injection site discomfort
+ 10687359       | Injection site bruising
+ 10687359       | Injection site pain
+ 10687359       | Injection site mass
+ 10687359       | Needle issue
+ 10687359       | Product use issue
+ 10687360       | Rib fracture
+ 10687360       | Fall
+ 10687361       | Haemolysis
+ 10687361       | Anaemia
+ 10687361       | Haemoglobin decreased
+ 10687363       | Bladder cancer recurrent
+ 10687363       | Illness
+ 10687363       | Peripheral swelling
+ 10687363       | Diarrhoea
+ 10687363       | Lower respiratory tract infection
+ 10687363       | Viral infection
+ 10687363       | Stress
+ 10687363       | Blood pressure diastolic increased
+ 10687363       | Flank pain
+ 10687363       | Ventricular extrasystoles
+ 10687363       | Dizziness
+ 10687363       | Pain in extremity
+ 10687363       | Heart rate decreased
+ 10687363       | Labyrinthitis
+ 10687363       | Blood cholesterol increased
+ 10687363       | Nephrolithiasis
+ 10687363       | Blood pressure increased
+ 10687363       | Blood pressure systolic increased
+ 10687363       | Discomfort
+ 10687363       | Injection site mass
+ 10687365       | Haemoglobin decreased
+ 10687365       | Rectal haemorrhage
+ 10687366       | Polydipsia
+ 10687366       | Nausea
+ 10687366       | Fatigue
+ 10687366       | Hyperglycaemia
+ 10687366       | Diabetes mellitus
+ 10687366       | Glycosylated haemoglobin increased
+ 10687366       | Polyuria
+ 10687366       | Dry mouth
+ 10687366       | Infection
+ 10687366       | Vomiting
+ 10687367       | Normal newborn
+ 10687367       | Maternal exposure during pregnancy
+ 10687368       | Vision blurred
+ 10687368       | Retinal detachment
+ 10687369       | Hyperhidrosis
+ 10687369       | Pyrexia
+ 10687371       | Psychotic disorder
+ 10687372       | Proteinuria
+ 10687372       | Renal hypoplasia
+ 10687372       | Developmental delay
+ 10687372       | Tubulointerstitial nephritis
+ 10687372       | Kidney small
+ 10687372       | Renal impairment
+ 10687372       | Foetal exposure during pregnancy
+ 10687372       | Renal failure
+ 10687372       | Growth retardation
+ 10687373       | Hyponatraemia
+ 10687374       | Dyspnoea
+ 10687374       | Pulmonary oedema
+ 10687374       | Cardiac arrest
+ 10687375       | Epilepsy
+ 10687375       | Nasopharyngitis
+ 10687376       | Neutrophil percentage increased
+ 10687376       | White blood cell count increased
+ 10687377       | Therapeutic response decreased
+ 10687377       | Hyperglycaemia
+ 10687379       | Adenocarcinoma of colon
+ 10687379       | Iron deficiency anaemia
+ 10687379       | Protein urine present
+ 10687379       | Sepsis
+ 10687379       | Second primary malignancy
+ 10687379       | White blood cell count decreased
+ 10687379       | Metastases to liver
+ 10687382       | Lymphoma
+ 10687383       | Dementia
+ 10687383       | Memory impairment
+ 10687383       | Medication overuse headache
+ 10687384       | Death
+ 10687385       | Atrial fibrillation
+ 10687385       | Gastrointestinal haemorrhage
+ 10687385       | Diarrhoea
+ 10687385       | Drug administration error
+ 10687385       | Haemoglobin decreased
+ 10687385       | Stress
+ 10687386       | Movement disorder
+ 10687387       | Sedation
+ 10687387       | Schizophrenia
+ 10687388       | Haemorrhagic stroke
+ 10687391       | Monoplegia
+ 10687391       | Back pain
+ 10687391       | Product use issue
+ 10687393       | Coma
+ 10687393       | Graft infection
+ 10687393       | Wound infection pseudomonas
+ 10687393       | Hepatitis C
+ 10687393       | Acute kidney injury
+ 10687393       | Liver transplant rejection
+ 10687393       | Cytomegalovirus infection
+ 10687393       | Klebsiella infection
+ 10687393       | Staphylococcal infection
+ 10687394       | Lupus nephritis
+ 10687394       | Drug ineffective
+ 10687394       | Disease recurrence
+ 10687394       | Hypocomplementaemia
+ 10687394       | Normal newborn
+ 10687394       | Exposure during pregnancy
+ 10687394       | Haemolytic anaemia
+ 10687398       | Gastrointestinal haemorrhage
+ 10687398       | Coma
+ 10687399       | Death
+ 10687401       | Gastrointestinal tube insertion
+ 10687403       | Localised infection
+ 10687404       | Hospitalisation
+ 10687405       | Speech disorder
+ 10687405       | Suicide attempt
+ 10687405       | Encephalitis viral
+ 10687406       | Herpes virus infection
+ 10687407       | Malaise
+ 10687407       | Lower respiratory tract infection
+ 10687407       | Cough
+ 10687407       | Stress
+ 10687407       | Urinary tract infection
+ 10687407       | Pneumonia
+ 10687409       | No therapeutic response
+ 10687409       | Acute myeloid leukaemia
+ 10687409       | Febrile neutropenia
+ 10687410       | Disease progression
+ 10687410       | Skin toxicity
+ 10687410       | Sepsis
+ 10687410       | Gastrointestinal toxicity
+ 10687410       | Infection
+ 10687410       | Adverse event
+ 10687410       | Drug ineffective
+ 10687411       | Pneumonia
+ 10687411       | Infected skin ulcer
+ 10687411       | Weight decreased
+ 10687413       | Palpitations
+ 10687414       | Seizure
+ 10687414       | White blood cell count decreased
+ 10687414       | Loss of consciousness
+ 10687415       | Upper respiratory tract infection
+ 10687416       | Drug ineffective
+ 10687416       | Blindness
+ 10687416       | Vision blurred
+ 10687416       | Diplopia
+ 10687419       | CD4 lymphocytes decreased
+ 10687419       | Lymphocyte count decreased
+ 10687422       | Muscle spasms
+ 10687422       | Incorrect drug administration duration
+ 10687422       | Abnormal withdrawal bleeding
+ 10687423       | Drug ineffective
+ 10687423       | Somnolence
+ 10687423       | Headache
+ 10687423       | Oropharyngeal pain
+ 10687424       | Mood swings
+ 10687424       | Decreased appetite
+ 10687424       | Weight decreased
+ 10687424       | Implant site pain
+ 10687425       | Death
+ 10687426       | Death
+ 10687427       | Blood glucose increased
+ 10687427       | Dysphagia
+ 10687427       | Trigger finger
+ 10687427       | Blood glucose decreased
+ 10687427       | Gastrointestinal pain
+ 10687428       | Dizziness
+ 10687428       | Drug interaction
+ 10687431       | Seizure
+ 10687431       | Elbow operation
+ 10687431       | Fall
+ 10687431       | Balance disorder
+ 10687431       | Disability
+ 10687431       | Blood glucose increased
+ 10687433       | Intervertebral disc protrusion
+ 10687434       | Pyrexia
+ 10687435       | Prostate cancer
+ 10687435       | Glaucoma
+ 10687435       | Urinary tract obstruction
+ 10687437       | Cervix carcinoma
+ 10687437       | Lower respiratory tract infection
+ 10687437       | Cutaneous vasculitis
+ 10687437       | Human papilloma virus test positive
+ 10687438       | Gastric disorder
+ 10687438       | Blood pressure decreased
+ 10687438       | Fungal infection
+ 10687438       | Medication error
+ 10687438       | Weight decreased
+ 10687439       | Lower respiratory tract infection
+ 10687439       | Urinary tract infection
+ 10687441       | Bone pain
+ 10687441       | Pneumonia
+ 10687441       | Pain in extremity
+ 10687441       | Viral infection
+ 10687441       | Chest pain
+ 10687441       | Myalgia
+ 10687442       | Nausea
+ 10687442       | Abdominal discomfort
+ 10687442       | Oedema
+ 10687442       | Diarrhoea
+ 10687442       | Vomiting
+ 10687442       | Flushing
+ 10687442       | Weight decreased
+ 10687442       | Palpitations
+ 10687442       | Oedema peripheral
+ 10687444       | Febrile neutropenia
+ 10687444       | Thrombocytopenia
+ 10687444       | Constipation
+ 10687444       | Disease progression
+ 10687444       | Neutropenia
+ 10687444       | Infection
+ 10687445       | Toxicity to various agents
+ 10687446       | Pain
+ 10687446       | Device dislocation
+ 10687446       | Emotional distress
+ 10687446       | Injury
+ 10687447       | Abdominal pain
+ 10687447       | Injury
+ 10687447       | General physical health deterioration
+ 10687447       | Dizziness
+ 10687447       | Device issue
+ 10687447       | Uterine perforation
+ 10687447       | Headache
+ 10687447       | Device breakage
+ 10687447       | Complication of device removal
+ 10687447       | Infection
+ 10687448       | Pain
+ 10687448       | Injury
+ 10687448       | Embedded device
+ 10687448       | Uterine perforation
+ 10687448       | Ovarian cyst
+ 10687448       | Uterine cyst
+ 10687449       | Pain
+ 10687449       | Embedded device
+ 10687449       | Uterine enlargement
+ 10687449       | Injury
+ 10687450       | Pain
+ 10687450       | Injury
+ 10687450       | Device dislocation
+ 10687450       | Emotional distress
+ 10687451       | Embedded device
+ 10687451       | Device misuse
+ 10687451       | Injury
+ 10687451       | Pain
+ 10687451       | Emotional distress
+ 10687452       | Anxiety
+ 10687452       | Injury
+ 10687452       | Infertility female
+ 10687452       | Uterine perforation
+ 10687452       | Depression
+ 10687452       | Emotional distress
+ 10687452       | Pain
+ 10687453       | Injury
+ 10687453       | Pain
+ 10687453       | Embedded device
+ 10687454       | Emotional distress
+ 10687454       | Pain
+ 10687454       | Device dislocation
+ 10687454       | Injury
+ 10687456       | Device issue
+ 10687456       | Pain
+ 10687456       | Vaginal haemorrhage
+ 10687456       | Injury
+ 10687456       | Embedded device
+ 10687456       | Device difficult to use
+ 10687456       | Device breakage
+ 10687456       | Complication of device removal
+ 10687457       | Uterine perforation
+ 10687457       | Injury
+ 10687457       | Uterine scar
+ 10687457       | Gastrointestinal injury
+ 10687457       | Pain
+ 10687457       | Device issue
+ 10687458       | Pain
+ 10687458       | Emotional distress
+ 10687458       | Anxiety
+ 10687458       | Depression
+ 10687458       | Embedded device
+ 10687458       | Device issue
+ 10687458       | Vaginal infection
+ 10687458       | Injury
+ 10687459       | Pain
+ 10687459       | Injury
+ 10687459       | Depression
+ 10687459       | Drug ineffective
+ 10687459       | Device dislocation
+ 10687459       | Emotional distress
+ 10687459       | Ectopic pregnancy with contraceptive device
+ 10687460       | Abdominal pain
+ 10687460       | Dyspareunia
+ 10687460       | Injury
+ 10687460       | Vulvovaginal dryness
+ 10687460       | Depression
+ 10687460       | Device issue
+ 10687460       | Device difficult to use
+ 10687460       | Fungal infection
+ 10687460       | Emotional distress
+ 10687460       | Anxiety
+ 10687460       | Vaginal odour
+ 10687460       | Device dislocation
+ 10687460       | Urinary tract infection
+ 10687461       | Injury
+ 10687461       | Emotional distress
+ 10687461       | Depression
+ 10687461       | Thrombosis
+ 10687461       | Cervical dysplasia
+ 10687461       | Device dislocation
+ 10687461       | Anxiety
+ 10687461       | Off label use of device
+ 10687461       | Pain
+ 10687461       | Device use error
+ 10687462       | Emotional distress
+ 10687462       | Device dislocation
+ 10687462       | Pain
+ 10687462       | Injury
+ 10687463       | Device expulsion
+ 10687464       | Off label use
+ 10687464       | Cystitis
+ 10687464       | Pain
+ 10687464       | Abdominal pain
+ 10687464       | Peritonitis
+ 10687464       | Pelvic inflammatory disease
+ 10687464       | Injury
+ 10687464       | Device dislocation
+ 10687466       | Loss of libido
+ 10687466       | Device issue
+ 10687466       | Vomiting
+ 10687466       | Emotional distress
+ 10687466       | Abdominal pain
+ 10687466       | Nausea
+ 10687466       | Uterine perforation
+ 10687466       | Depression
+ 10687466       | Pelvic pain
+ 10687466       | Injury
+ 10687466       | Pain
+ 10687466       | Infection
+ 10687467       | Embedded device
+ 10687467       | Pain
+ 10687467       | Injury
+ 10687468       | Metrorrhagia
+ 10687468       | Menorrhagia
+ 10687468       | Emotional distress
+ 10687468       | Pelvic pain
+ 10687468       | Embedded device
+ 10687468       | Abdominal pain
+ 10687468       | Depression
+ 10687468       | Injury
+ 10687468       | Marital problem
+ 10687468       | Infertility female
+ 10687468       | Stress
+ 10687469       | Ectopic pregnancy with contraceptive device
+ 10687469       | Injury
+ 10687469       | Drug ineffective
+ 10687469       | Abdominal pain
+ 10687469       | Embedded device
+ 10687469       | Pelvic inflammatory disease
+ 10687470       | Pain
+ 10687470       | Injury
+ 10687470       | Emotional distress
+ 10687470       | Device dislocation
+ 10687471       | Abortion spontaneous
+ 10687471       | Pregnancy with contraceptive device
+ 10687471       | Drug ineffective
+ 10687472       | Fibroma
+ 10687472       | Device issue
+ 10687472       | Device dislocation
+ 10687472       | Infertility female
+ 10687472       | Depression
+ 10687472       | Anxiety
+ 10687472       | Pain
+ 10687472       | Emotional distress
+ 10687472       | Injury
+ 10687472       | Genital haemorrhage
+ 10687473       | Pain
+ 10687473       | Device dislocation
+ 10687473       | Injury
+ 10687473       | Emotional distress
+ 10687474       | Emotional distress
+ 10687474       | Injury
+ 10687474       | Uterine perforation
+ 10687474       | Pain
+(1776 rows)
+
